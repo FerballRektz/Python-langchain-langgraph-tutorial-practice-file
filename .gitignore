@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# keys (always type your key here or it will get leaked)
+keys.yml 
+
+
+# programs
+langchain_test.py
+main.py
